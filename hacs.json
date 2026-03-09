@@ -1,0 +1,5 @@
+{
+  "name": "UK Carbon Intensity",
+  "render_readme": true,
+  "domains": ["sensor"]
+}
